@@ -17,3 +17,6 @@ keywords = ["pharmacovigilance", "openfda", "faers", "sasa", "pdb", "protac", "t
 [project.urls]
 Homepage = "https://jmbailey-bio.github.io"
 Repository = "https://github.com/jmbailey-bio/verified-target-triage-kit"
+
+[tool.setuptools]
+packages = ["verified_target_triage"]
