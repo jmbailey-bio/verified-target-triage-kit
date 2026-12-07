@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this toolkit or unified open datasets, please cite:"
+title: "Verified Target-Triage Toolkit & Unified Multi-Target Translational Atlases"
+version: "2026.12.6"
+date-released: "2026-12-06"
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/jmbailey-bio/verified-target-triage-kit"
+url: "https://jmbailey-bio.github.io"
+license: "MIT"

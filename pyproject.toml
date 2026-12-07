@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verified-target-triage"
+version = "2026.12.6"
+description = "Open-source computational pharmacology (OpenFDA FAERS), 160-point Fibonacci Shrake-Rupley 3D PDB SASA, and unified translational atlases."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Jacob M. Bailey", email = "jacob.michael.bailey@gmail.com"}
+]
+keywords = ["pharmacovigilance", "openfda", "faers", "sasa", "pdb", "protac", "translational-research"]
+
+[project.urls]
+Homepage = "https://jmbailey-bio.github.io"
+Repository = "https://github.com/jmbailey-bio/verified-target-triage-kit"

@@ -1,0 +1,33 @@
+name: Toolkit & Dataset CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install package & run unit tests
+        run: |
+          pip install --no-build-isolation -e .
+          python3 -m unittest discover -s tests -v
+      - name: Verify CSV dataset headers
+        run: |
+          python3 - <<'PY'
+          import csv
+          from pathlib import Path
+          for p in sorted(Path("datasets").glob("*.csv")):
+              with p.open("r", encoding="utf-8", newline="") as f:
+                  r = csv.DictReader(f)
+                  rows = sum(1 for _ in r)
+                  assert "source_topic" in (r.fieldnames or []), p.name
+                  assert "source_doi" in (r.fieldnames or []), p.name
+                  print(f"[PASS] {p.name}: {rows} rows, provenance columns verified")
+          PY
