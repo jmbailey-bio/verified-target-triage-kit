@@ -19,9 +19,9 @@ pip install git+https://github.com/jmbailey-bio/verified-target-triage-kit.git
 ## Unified Open Atlases (`datasets/` · Snapshot `2026.12.7`)
 | Dataset | Rows | Provenance |
 | :--- | ---: | :--- |
-| [`datasets/MASTER_FAERS_ATLAS.csv`](datasets/MASTER_FAERS_ATLAS.csv) | `16,060` rows | Provenance-tagged (`source_topic`, `source_doi`) |
-| [`datasets/MASTER_SASA_ATLAS.csv`](datasets/MASTER_SASA_ATLAS.csv) | `16,182` rows | Provenance-tagged (`source_topic`, `source_doi`) |
-| [`datasets/MASTER_PROTAC_ATLAS.csv`](datasets/MASTER_PROTAC_ATLAS.csv) | `308` rows | Provenance-tagged (`source_topic`, `source_doi`) |
+| [`datasets/MASTER_FAERS_ATLAS.csv`](datasets/MASTER_FAERS_ATLAS.csv) | `16,120` rows | Provenance-tagged (`source_topic`, `source_doi`) |
+| [`datasets/MASTER_SASA_ATLAS.csv`](datasets/MASTER_SASA_ATLAS.csv) | `16,196` rows | Provenance-tagged (`source_topic`, `source_doi`) |
+| [`datasets/MASTER_PROTAC_ATLAS.csv`](datasets/MASTER_PROTAC_ATLAS.csv) | `316` rows | Provenance-tagged (`source_topic`, `source_doi`) |
 | [`datasets/MASTER_DEPMAP_ATLAS.csv`](datasets/MASTER_DEPMAP_ATLAS.csv) | `2,291` rows | Provenance-tagged (`source_topic`, `source_doi`) |
 
 Every row preserves its exact `source_topic` and live Zenodo `source_doi` so external researchers can trace every value back to its primary study and raw analysis script.
