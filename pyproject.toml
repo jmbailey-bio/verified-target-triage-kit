@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "verified-target-triage"
-version = "2026.12.6"
+version = "2026.12.7"
 description = "Open-source computational pharmacology (OpenFDA FAERS), 160-point Fibonacci Shrake-Rupley 3D PDB SASA, and unified translational atlases."
 readme = "README.md"
 requires-python = ">=3.10"

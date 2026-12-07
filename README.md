@@ -16,7 +16,7 @@ pip install git+https://github.com/jmbailey-bio/verified-target-triage-kit.git
 - `compute_atom_sasa` & `fibonacci_sphere`: Deterministic 160-point Fibonacci-sphere Shrake-Rupley SASA (`1.40 Å` water probe) for 3D PDB exit-vector & surface-lysine ranking.
 - `ACADEMIC_PRINT_CSS`, `fmt_minus`, `nowrap_ci`, `nowrap_sci`: Publication-ready academic PDF formatting helpers.
 
-## Unified Open Atlases (`datasets/` · Snapshot `2026.12.6`)
+## Unified Open Atlases (`datasets/` · Snapshot `2026.12.7`)
 | Dataset | Rows | Provenance |
 | :--- | ---: | :--- |
 | [`datasets/MASTER_FAERS_ATLAS.csv`](datasets/MASTER_FAERS_ATLAS.csv) | `3,665` rows | Provenance-tagged (`source_topic`, `source_doi`) |
