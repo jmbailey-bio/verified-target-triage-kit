@@ -19,7 +19,7 @@ pip install git+https://github.com/jmbailey-bio/verified-target-triage-kit.git
 ## Unified Open Atlases (`datasets/` · Snapshot `2026.12.7`)
 | Dataset | Rows | Provenance |
 | :--- | ---: | :--- |
-| [`datasets/MASTER_FAERS_ATLAS.csv`](datasets/MASTER_FAERS_ATLAS.csv) | `15,063` rows | Provenance-tagged (`source_topic`, `source_doi`) |
+| [`datasets/MASTER_FAERS_ATLAS.csv`](datasets/MASTER_FAERS_ATLAS.csv) | `15,703` rows | Provenance-tagged (`source_topic`, `source_doi`) |
 | [`datasets/MASTER_SASA_ATLAS.csv`](datasets/MASTER_SASA_ATLAS.csv) | `10,741` rows | Provenance-tagged (`source_topic`, `source_doi`) |
 | [`datasets/MASTER_PROTAC_ATLAS.csv`](datasets/MASTER_PROTAC_ATLAS.csv) | `293` rows | Provenance-tagged (`source_topic`, `source_doi`) |
 | [`datasets/MASTER_DEPMAP_ATLAS.csv`](datasets/MASTER_DEPMAP_ATLAS.csv) | `2,199` rows | Provenance-tagged (`source_topic`, `source_doi`) |
