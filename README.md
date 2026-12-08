@@ -20,7 +20,7 @@ pip install git+https://github.com/jmbailey-bio/verified-target-triage-kit.git
 | Dataset | Rows | Provenance |
 | :--- | ---: | :--- |
 | [`datasets/MASTER_FAERS_ATLAS.csv`](datasets/MASTER_FAERS_ATLAS.csv) | `35,609` rows | Provenance-tagged (`source_topic`, `source_doi`) |
-| [`datasets/MASTER_SASA_ATLAS.csv`](datasets/MASTER_SASA_ATLAS.csv) | `29,502` rows | Provenance-tagged (`source_topic`, `source_doi`) |
+| [`datasets/MASTER_SASA_ATLAS.csv`](datasets/MASTER_SASA_ATLAS.csv) | `29,536` rows | Provenance-tagged (`source_topic`, `source_doi`) |
 | [`datasets/MASTER_PROTAC_ATLAS.csv`](datasets/MASTER_PROTAC_ATLAS.csv) | `717` rows | Provenance-tagged (`source_topic`, `source_doi`) |
 | [`datasets/MASTER_DEPMAP_ATLAS.csv`](datasets/MASTER_DEPMAP_ATLAS.csv) | `8,848` rows | Provenance-tagged (`source_topic`, `source_doi`) |
 
